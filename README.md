@@ -37,6 +37,17 @@
 
 > Pix-Utils is a set of tools to parse, generate and validate payments of Brazil Instant Payment System (Pix), making fast and simple to handle charges and proccess then in your project.
 
+<!-- 🇧🇷 🇺🇸 -->
+# Features
+| Feature | Status | Docs |
+|:--|:--:|:--:|
+| [Generate Pix QR Code: Base64 image format](#export-to-base64-image) | ✔️ | 🇧🇷 [🇺🇸](https://www-bcb-gov-br.translate.goog/estabilidadefinanceira/pix-cobranca?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp&_x_tr_hist=true)|
+| Generate Pix Copia e Cola] | ✔️ | 🇧🇷 [🇺🇸](https://www-bcb-gov-br.translate.goog/estabilidadefinanceira/pix-cobranca?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp&_x_tr_hist=true) |
+| [Parse PIX BRCode](#parse-brcode) | ✔️ | |
+| [QR Code Estático](#create-static-pix) | ✔️| [🇧🇷](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf#:~:text=QR%20Code%20est%C3%A1tico%20apresenta%20um%20rol) |
+| [QR Code Dinâmico](#create-dynamic-pix) | ✔️ | 🇧🇷 |
+| Generate Pix Composto: recorrência | ✔️ | 🇧🇷 [🇺🇸](https://www-bcb-gov-br.translate.goog/estabilidadefinanceira/pix-automatico?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp) |
+
 # 🚀 Usage
 
 ### Install the package in your project
@@ -80,6 +91,13 @@ if (!hasError(pix)) {
   // 00020126540014br.gov.bcb.pix2532https://pix.thalesogliari.com.br5204000053039865802BR5914Thales Ogliari6009SAO PAULO62070503***63043FD3
 }
 ```
+
+### Create _Composed Pix_ with static data and recurrence
+```js
+TbI
+```
+
+### Create _Composed Pix_ with with dynamic data (immediate or due date payment) and recurrence
 
 ### Throw errors
 
